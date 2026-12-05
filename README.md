@@ -60,4 +60,5 @@ Goal must be fully met to receive any reward.
 
 ## Status
 
-🚧 In active development
+Complete
+https://vault-savings-app.vercel.app/
