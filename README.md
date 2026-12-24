@@ -9,6 +9,8 @@ progress, and earn a reward only if you fully reach the goal by its deadline.
 > are only calculated and displayed. Please use sample data and a unique
 > password in the demo.
 
+<img width="1600" height="2000" alt="vault-collage" src="https://github.com/user-attachments/assets/33d1dc3b-595c-47d9-a96d-443e2cd71e9d" />
+
 ## How it works
 
 1. Create an account and sign in.
